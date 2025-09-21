@@ -1,0 +1,13 @@
+Walk me through a project you built with Python. What was the architecture like?
+
+How do you structure REST APIs? Can you describe status codes, request/response flow?
+
+How would you design a simple user login system (authentication + database)?
+
+Difference between synchronous vs. asynchronous APIs (FastAPI vs. Django).
+
+How would you connect a Python backend to a database (SQL/NoSQL)? Examples?
+
+What’s your understanding of Docker and why it’s useful in development/deployment?
+
+How would you debug a slow API?
